@@ -1,0 +1,109 @@
+ASSIGNMENT ON DBMS
+
+
+1. types of ralational database 
+2. meaning of ORM
+3. types of ORM
+
+ANSWERS 
+1.1. Based on Deployment
+
+On-Premises RDBMS
+Installed and managed on local servers.
+Examples: Oracle Database, Microsoft SQL Server, MySQL.
+
+Cloud-Based RDBMS
+Hosted in the cloud, scalable, and managed by providers.
+Examples: Amazon RDS, Google Cloud SQL, Microsoft Azure SQL Database.
+
+
+2. Based on Usage / Size
+
+Enterprise RDBMS
+Designed for very large organizations with high security, scalability, and performance.
+Examples: Oracle, IBM Db2, Microsoft SQL Server.
+
+Open-Source RDBMS
+Free or community-driven relational databases.
+Examples: MySQL, PostgreSQL, MariaDB.
+
+Embedded RDBMS
+Lightweight databases that run inside applications or devices.
+Examples: SQLite, Firebird.
+
+
+3. Based on Licensing
+
+Commercial RDBMS – require licenses and come with full vendor support (e.g., Oracle, SQL Server).
+
+Free / Open-Source RDBMS – free to use and community-supported (e.g., MySQL, PostgreSQL).
+
+
+4. Based on Features
+
+Object-Relational Databases (ORDBMS)
+Extend traditional relational databases with support for objects, classes, inheritance.
+Examples: PostgreSQL, Oracle (with object features).
+
+Distributed RDBMS
+Data is spread across multiple servers/nodes but still accessed with SQL.
+Examples: CockroachDB, Google Spanner.
+
+
+
+
+2. It is a programming technique that allows developers to interact with a relational database (like MySQL, PostgreSQL, or SQL Server) using the objects of a programming language (like Python, Java, or JavaScript) instead of writing raw SQL queries.
+
+
+
+3. 1. Based on Implementation Approach
+
+Active Record ORM
+
+Each database table is represented as a class.
+
+Each row in the table becomes an object.
+
+The object has both data (fields) and methods for database operations.
+
+Example: Ruby on Rails ActiveRecord, Laravel Eloquent (PHP).
+
+
+Data Mapper ORM
+
+Separates the in-memory objects from the database.
+
+Objects don’t directly handle queries; instead, a mapper translates between objects and database rows.
+
+More flexible and better for large applications.
+
+Example: Hibernate (Java), Doctrine (PHP), SQLAlchemy (Python).
+
+🔹 2. Based on Programming Language
+
+Python ORMs → Django ORM, SQLAlchemy, Peewee.
+
+JavaScript/Node.js ORMs → Sequelize, TypeORM, Prisma, Objection.js.
+
+Java ORMs → Hibernate, EclipseLink, JPA implementations.
+
+C#/.NET ORMs → Entity Framework, Dapper (micro-ORM).
+
+PHP ORMs → Laravel Eloquent, Doctrine.
+
+Ruby ORMs → ActiveRecord.
+
+🔹 3. Based on Scale / Complexity
+
+Full-Featured ORMs → Provide schema migrations, relationships, caching, and query building.
+(Examples: Hibernate, Entity Framework, Sequelize, SQLAlchemy)
+
+Micro ORMs → Lightweight, minimal overhead, mostly just map objects to queries.
+(Examples: Dapper for .NET, PetaPoco, Orator for Python)
+
+🔹 4. Based on Database Type
+
+Relational ORMs → Work with SQL databases (MySQL, PostgreSQL, Oracle, SQL Server).
+
+NoSQL ORMs (sometimes called ODM – Object Document Mappers) → Work with NoSQL databases like MongoDB.
+(Examples: Mongoose for MongoDB in Node.js, Morphia for Java MongoDB)
